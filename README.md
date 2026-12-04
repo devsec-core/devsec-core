@@ -59,23 +59,19 @@ I believe good software development is built on a few essential principles:
 
 ---
 
-## GitHub Analytics
+## GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=devsec-core&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devsec-core&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+  <img src="https://streak-stats.demolab.com?user=devsec-core&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=devsec-core&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devsec-core&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <a href="https://github.com/devsec-core?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20My-Repositories-181717?style=for-the-badge&logo=github" alt="My repositories" />
+  </a>
+  <a href="https://github.com/devsec-core?tab=overview">
+    <img src="https://img.shields.io/badge/View-My%20Profile-2563EB?style=for-the-badge&logo=github" alt="My profile" />
+  </a>
 </p>
 
 ---
